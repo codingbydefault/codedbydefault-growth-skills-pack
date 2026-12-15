@@ -1,5 +1,7 @@
 # Showcase — what good output looks like
 
+> Real outputs from live runs (not illustrations): [real-results.md](real-results.md)
+
 Short, honest before/after examples per skill. Excerpts are illustrative
 (typical shape/length, no invented metrics or client claims); run the skill
 on your own material for real output. Guardrails in every example:

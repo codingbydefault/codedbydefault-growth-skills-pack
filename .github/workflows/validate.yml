@@ -1,0 +1,22 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Structural validation (16 skills, frontmatter, licenses)
+        run: node bin/cbd-skills.js --validate
+      - name: Install smoke test (subset into clean skills dir)
+        run: |
+          mkdir -p "$HOME/.config/opencode/skills"
+          node bin/cbd-skills.js brand-voice seo
+          test -f "$HOME/.config/opencode/skills/brand-voice/SKILL.md"
+          test -f "$HOME/.config/opencode/skills/seo/SKILL.md"

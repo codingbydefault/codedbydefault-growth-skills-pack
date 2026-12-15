@@ -19,8 +19,16 @@ npx github:codingbydefault/codedbydefault-growth-skills-pack brand-voice seo
 ```
 
 Then tell your agent e.g. *"Use brand-voice on these 3 posts"*. What good
-output looks like per skill: [examples/showcase.md](examples/showcase.md).
+output looks like per skill: [examples/showcase.md](examples/showcase.md) —
+and [real outputs from live runs](examples/real-results.md).
 How they're tested: [tests/README.md](tests/README.md).
+
+**By category:** foundation (`brand-voice`, `social-template-builder`) ·
+content & video (`content-engine`, `stories-reels`, `auto-shorts`,
+`image-studio`, `video-studio`, `short-video-distribution`) · website
+pipeline (`website-copy-extractor` → `website-upgrader` → `website-rebuilder`)
+· growth & research (`instagram-growth`, `lead-intelligence`,
+`marketing-campaign`, `seo`, `market-research`).
 
 ## Skills in the pack
 
