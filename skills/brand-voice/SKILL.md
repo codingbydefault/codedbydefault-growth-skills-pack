@@ -33,7 +33,8 @@ Do not use generic platform exemplars as source material.
 2. Prefer recent material over old material unless the user says the older writing is more canonical.
 3. Separate "public launch voice" from "private working voice" if the source set clearly splits.
 4. If live X access is available, use `x-api` to pull recent original posts before drafting.
-5. If site copy matters, include the current ECC landing page and repo/plugin framing.
+5. If site copy matters, include the current site copy from the brand folder
+   (`brand-reference/<slug>/website/content-inventory.md`).
 
 ## What to Extract
 
@@ -82,8 +83,22 @@ Delete and rewrite any of these:
 ## Persistence Rules
 
 - Reuse the latest confirmed `VOICE PROFILE` across related tasks in the same session.
-- If the user asks for a durable artifact, save the profile in the requested workspace location or memory surface.
-- Do not create repo-tracked files that store personal voice fingerprints unless the user explicitly asks for that.
+- If the user asks for a durable artifact (or during a `growth-team` takeover),
+  save it in the brand's canonical folder: `brand-reference/<slug>/voice-profile.md`.
+  That folder is the single source of truth every agent reads by slug — do not
+  write the profile into a skill folder or another brand's folder, and do not
+  overwrite a confirmed profile without founder approval.
+- Do not create repo-tracked files that store personal voice fingerprints unless
+  the user explicitly asks for that.
+
+## Brand folder hook (growth-team)
+
+During takeover, build/refresh `brand-reference/<slug>/voice-profile.md` from
+real sources (site copy, recent organic posts/captions, founder samples).
+Downstream skills (`content-engine`, `instagram-growth`, `stories-reels`,
+`marketing-campaign`, outreach agents) consume that file + `brand.json`; never
+re-derive a second voice model. If no real sample exists, ask for 3–5 posts or
+mark the voice lane `TO_CONFIRM` — never invent a founder voice.
 
 ## Downstream Use
 

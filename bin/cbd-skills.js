@@ -108,6 +108,18 @@ for (const n of names) {
   console.log(`installed: ${n}`);
 }
 
+// Shared tool helpers (output-qa.py, brand_guard.py) so installed skills can run QA.
+const toolsSrc = join(PKG_ROOT, "tools");
+const toolsDest = join(dest, "_pack-tools");
+if (existsSync(toolsSrc)) {
+  const toolsAllowed = opts.names.length === 0 || opts.force || !existsSync(toolsDest);
+  if (toolsAllowed) {
+    if (existsSync(toolsDest) && opts.force) rmSync(toolsDest, { recursive: true, force: true });
+    cpSync(toolsSrc, toolsDest, { recursive: true });
+    console.log(`installed: _pack-tools/ -> ${toolsDest}`);
+  }
+}
+
 if (opts.withBrand) {
   const brandSrc = join(PKG_ROOT, "brand-reference");
   const brandDest = resolve(process.cwd(), "brand-reference");

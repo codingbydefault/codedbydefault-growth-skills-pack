@@ -12,11 +12,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Structural validation (16 skills, frontmatter, licenses)
+      - name: Structural validation (28 skills, frontmatter, licenses)
         run: node bin/cbd-skills.js --validate
+      - name: Script tests (extractor, renderer, brand guard, growth team)
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - name: Install smoke test (subset into clean skills dir)
         run: |
           mkdir -p "$HOME/.config/opencode/skills"
           node bin/cbd-skills.js brand-voice seo
           test -f "$HOME/.config/opencode/skills/brand-voice/SKILL.md"
           test -f "$HOME/.config/opencode/skills/seo/SKILL.md"
+          test -f "$HOME/.config/opencode/skills/_pack-tools/output-qa.py"

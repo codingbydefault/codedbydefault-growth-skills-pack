@@ -149,7 +149,19 @@ Fix: Generate a unique title per product using the product name and primary cate
 
 ## Related Skills
 
-- `seo-specialist`
-- `frontend-patterns`
+- `seo-specialist` (if installed)
+- `frontend-patterns` (if installed)
 - `brand-voice`
 - `market-research`
+- `website-upgrader`, `website-rebuilder`, `growth-team` (takeover orchestration)
+
+## Growth-team handoff & scoring
+
+During a takeover, write the audit with concrete evidence into
+`growth-runs/<slug>-<date>/website/` and feed findings into
+`website-upgrader/references/website-scorecard.md` (categories 8–10 cover SEO,
+technical discoverability and performance/mobile/accessibility). Inputs come
+from the brand folder (`brand-reference/<slug>/website/content-inventory.json`)
+and a rendered browser check — never grade from assumptions. Every finding
+names the page/asset and the fix; unverifiable items say what is needed to
+measure them (`N/A — needs <tool>`).

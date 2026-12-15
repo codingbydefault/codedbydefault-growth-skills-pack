@@ -9,16 +9,20 @@ metadata:
 
 # Website Rebuilder (step 3: build + test exactly what step 2 specified)
 
-Step 3 of the pipeline. Inputs: approved `copy-v2.md`, `content-inventory.json`,
-brand tokens (`brand-reference/<brand>/brand.json`), template layouts from
-`social-template-builder` where visuals are needed. **No copy ships without
-founder approval of the v2 text** — this skill applies, it doesn't decide.
+Step 3 of the pipeline. Inputs: `copy-v2.md` + `upgrade-plan.md` +
+`scorecard-before.md`, `content-inventory.json`, brand tokens + canonical logo
+from `brand-reference/<brand>/` (`tools/brand_guard.py check --slug <brand>`
+first), template layouts from `social-template-builder` where visuals are
+needed. **Implement on a branch/local preview; live deploy/publishing only
+after explicit approval of that branch/commit.** No invented claims: this
+skill applies the plan item-by-item, it doesn't rewrite or decide copy.
 
 
 ## Contract with step 2 (website-upgrader)
-This skill has **no editorial mandate**. It implements the approved upgrade
-plan item-by-item (NOW + NEXT; LATER only if explicitly pulled in). Every
-plan item gets an acceptance line in the delivery report:
+This skill has **no editorial mandate**. It implements the upgrade plan
+item-by-item (NOW + NEXT; LATER only if explicitly pulled in), on a branch or
+local preview before sign-off. Every plan item gets an acceptance line in the
+delivery report:
 `UPGRADE-01 hero copy → applied in <file/component> → build ✓ → screenshot ✓`.
 If the plan asks for something the codebase can't do cleanly, stop and
 report the blocker with options — don't improvise a different design/copy.
@@ -50,9 +54,26 @@ report the blocker with options — don't improvise a different design/copy.
    hierarchy sane. Screenshot hero + each changed section.
 5. **Visual QA** — screenshot vs `social-template-builder` design rules:
    contrast, spacing rhythm, logo safe area, no placeholder text anywhere.
-6. **Report** — diff summary (files changed), build/test results verbatim,
-   screenshots list, remaining open items (unverified claims, missing assets).
-   Deploy only on explicit founder go.
+6. **Report** — `delivery-report.md`: diff summary (files changed), per-item
+   mapping + evidence, build/test results verbatim, screenshots list, remaining
+   open items (unverified claims, assumptions, missing assets), and
+   `scorecard-after.md` (same rubric, evidence per changed category).
+   Branch/commit + rollback recorded. Deploy only on explicit founder/client go.
+
+## Definition of done (implementation side)
+- [ ] All implemented NOW/NEXT items mapped to files in `delivery-report.md`
+- [ ] Build + tests + screenshots (desktop + 375px) attached
+- [ ] `output-qa.py` PASS on changed copy/HTML + inspected renders
+- [ ] `brand_guard.py check --slug <brand>` PASS (canonical logo/colors used)
+- [ ] `scorecard-after.md` with before → after per changed category
+- [ ] Live deploy/verify only after recorded approval (approval text/date)
+
+## Brand folder (single source of truth)
+All brand tokens, voice and the canonical logo come from
+`brand-reference/<brand>/`; run `tools/brand_guard.py check --slug <brand>`
+before building. Never hard-code/borrow another brand's logo or colors; update
+brand tokens centrally in `brand.json` (with founder confirmation), not inside
+components.
 
 ## Guardrails
 - Work on a branch/copy first when the repo is client work; never rewrite

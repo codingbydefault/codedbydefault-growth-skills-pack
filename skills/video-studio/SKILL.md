@@ -11,7 +11,11 @@ metadata:
 
 Short-form video, produced like a system: brand tokens in, publish-ready
 9:16 out. Brand source of truth: `brand-reference/<brand>/brand.json`
-(`video` block: aspect, fps, caption style, intro/outro).
+(`video` block: aspect, fps, caption style, intro/outro + pinned `logo.primary`).
+Before any render/assembly: `python3 tools/brand_guard.py check --slug <brand>`
+must PASS; use the pinned logo file for the intro/outro/watermark overlay, never
+a copy or another brand's mark. Re-read brand.json each run so updates flow
+through automatically.
 
 ## When to Use
 

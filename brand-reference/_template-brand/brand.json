@@ -5,6 +5,7 @@
   "colors": { "bg": "#0A0F0E", "bg2": "#0D1512", "accent": "#2DD4BF", "text": "#F4FBF9", "muted": "#8FB5AD" },
   "fonts": { "head": "Noto Sans Black", "body": "Noto Sans" },
   "size": { "w": 1080, "h": 1350 },
+  "logo": { "primary": "logo/cbd-mint-logo.png", "sha256": "PINNED_BY_BRAND_GUARD", "updated": "2026-12-15" },
   "image": {
     "ratios": { "feed": "4:5 1080x1350", "square": "1:1 1080x1080", "story": "9:16 1080x1920" },
     "style": "clean modern, minimal, negative space — adjust per brand"

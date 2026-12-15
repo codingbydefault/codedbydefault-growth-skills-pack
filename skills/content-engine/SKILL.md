@@ -36,6 +36,11 @@ Before drafting, identify the source set:
 - screenshots
 - prior posts from the same author
 
+During a `growth-team` takeover, the brand's canonical
+`brand-reference/<slug>/brand.json` (tokens/logo/voice lane) and
+`voice-profile.md` are the source of truth for every channel — read them instead
+of re-deriving brand style; never invent claims/metrics.
+
 If the user wants a specific voice, build a voice profile from real examples before writing.
 Use `brand-voice` as the canonical workflow when voice consistency matters across more than one output.
 

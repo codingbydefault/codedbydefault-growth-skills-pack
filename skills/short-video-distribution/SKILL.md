@@ -134,6 +134,27 @@ Before reporting done:
 - `crosspost` for text posts on X, LinkedIn, Threads, and Bluesky
 - `social-publisher` for publishing through a SocialClaw workspace
 - `x-api` for posting the clip on X
+- `growth-team` (takeover orchestration + standing social manager)
+
+## Brand folder guard
+
+Before writing metadata or publishing, read the brand's canonical tokens/logo
+from `brand-reference/<slug>/` (pinned `logo.primary`/`sha256` in `brand.json`;
+check with `tools/brand_guard.py check --slug <slug>`). Never borrow another
+brand's logo/colors, and never invent metrics/claims in captions.
+
+## Handoff for `growth-team`
+
+A takeover run keeps one folder per scheduled post under
+`growth-runs/<slug>-<date>/social/posts/<date>-<slot>-<slug>/` with
+`asset.mp4` (or `.png`), `caption.md` (per-platform native captions/titles),
+`meta.json` (`post_id`, `status: READY_FOR_APPROVAL`, files, QA, privacy,
+disclosure) and one row in `social/schedule.csv` (date, time, tz, channel,
+format, pillar, post_id, status). Run `output-qa.py` on an exported frame
+(`--aspect 9:16 --min-width 1080`). After explicit approval record the approver +
+time in `run.json`, publish/schedule through the available path, and log the
+platform-returned link/status — or hand over `handoff/upload-sheet.md`. Nothing
+is posted/scheduled before approval.
 
 ## Anti-slop output gate
 

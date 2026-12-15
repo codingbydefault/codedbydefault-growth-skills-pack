@@ -10,8 +10,21 @@ metadata:
 # Website Copywriter (no AI slop)
 
 Step 2 of the website pipeline: renew and upgrade the site where needed — copy plus hierarchy, CTA flow, visuals and meta, prioritized NOW/NEXT/LATER. Input: `content-inventory.json` from
-`website-copy-extractor` + the brand's `voice-profile.md`. Output: rewritten copy per page (same true things, better said) + prioritized upgrade plan, each item traced to inventory evidence, plus a diff note per change. **Nothing unverified gets upgraded into
-a claim.** Unverified inputs become questions for the founder, not copy.
+`website-copy-extractor` + the brand's `voice-profile.md` + canonical tokens/logo
+from `brand-reference/<brand>/` (run `tools/brand_guard.py check` first; never
+borrow another brand's mark or colors). Output: rewritten copy per page (same
+true things, better said), a numeric **scorecard-before** (/100, rubric in
+`references/website-scorecard.md`) and a prioritized upgrade plan, each item
+traced to inventory evidence, plus a diff note per change.
+
+Artifacts (inside `growth-runs/<brand>-<date>/website/` during a takeover):
+`scorecard-before.md`, `copy-v2.md`, `upgrade-plan.md`. If founder decisions are
+missing, batch them (max 5) with a **recommended default** each and mark the
+default `ASSUMPTION — confirm on approval`; implementation happens on a
+branch/preview (`website-rebuilder`), live deploy only after explicit approval.
+**Nothing unverified gets upgraded into a claim.** Unverified inputs become
+questions for the founder, not copy. Verify CTA/form findings in the rendered
+DOM/browser before calling a CTA broken (static inventory may miss JS forms).
 
 ## Upgrade passes (in order)
 1. **Positioning pass** — first screen: who, pain, next step. Missing = item #1.
@@ -47,13 +60,19 @@ questions · invented metrics/testimonials/logos.
 
 ## Workflow
 
-1. Load inventory + voice profile. List UNVERIFIED claims → founder questions
-   (max 5, batched). Don't write around them silently.
+1. Load inventory + voice profile + brand tokens/logo. Score the untouched
+   site with `references/website-scorecard.md` → `scorecard-before.md` (10
+   categories, /100, evidence per line). List UNVERIFIED claims → founder
+   questions (max 5, batched, recommended default each). Don't write around
+   them silently. CTA/form issues must be verified in the rendered DOM/browser.
 2. Per page: keep structure that works, rewrite headline → subhead → body
    → CTA in that order. Preserve SEO-critical keywords from the original
    title/meta where honest.
 3. Deliver `copy-v2.md`: per page, BEFORE (quoted) / AFTER (new) / WHY
-   (one line). Founder approves before `website-rebuilder` touches code.
+   (one line); `upgrade-plan.md`: NOW/NEXT/LATER items with IDs, affected
+   files/routes if known, evidence; `scorecard-before.md`. Founder approves
+   before live deploy; `website-rebuilder` may implement on a branch/preview
+   with the plan and assumptions marked clearly.
 4. Meta title/description rewritten too (≤60 / ≤160 chars, one keyword).
 
 ## Output example shape
@@ -66,11 +85,23 @@ AFTER:  "Software and automation for service businesses.
 WHY: names audience + mechanism + outcome; drops "partner/innovative".
 ```
 
+## Scoring rubric (required)
+Use `references/website-scorecard.md`: 10 categories × 0–10 = /100, each score
+backed by inventory/browser/screenshot/SEO evidence. `website-rebuilder`
+produces `scorecard-after.md` with the same rubric; never raise a score without
+evidence, and never invent a number when a page could not be checked (`N/A`).
+
 ## Guardrails
 Same facts, better said. Never upgrade a claim's strength ("some clients"
 ≠ "trusted by hundreds"). Legal/finance/health wording flagged, not copied
 blindly. If the original is already excellent, say so and touch only what's
-broken — rewriting for sport is also slop.
+broken — rewriting for sport is also slop. Brand folder is the single source of
+truth: read tokens/logo from `brand-reference/<brand>/`, never hard-code another
+brand's colors/logo.
+
+## Related Skills
+- `website-copy-extractor` (step 1) → `website-rebuilder` (step 3)
+- `seo`, `brand-voice`, `growth-team` (full takeover orchestration)
 
 ## Anti-slop output gate
 

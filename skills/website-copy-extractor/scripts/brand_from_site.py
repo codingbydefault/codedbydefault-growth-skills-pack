@@ -8,7 +8,7 @@ linked CSS, theme-color), fonts (font-family stacks + @font-face), and writes:
   <out>/PALETTE.md        (detected colors ranked by frequency)
   <out>/FONTS.md          (detected font stacks)
 Stdlib only. Read-only against the site.
-Usage: brand_from_site.py https://example.com --out ../../brand-reference/<brand>
+Usage: brand_from_site.py https://example.com --out ../../brand-reference/<brand>/website
 """
 import argparse, collections, json, os, re, sys, urllib.request
 from urllib.parse import urljoin, urlparse

@@ -34,5 +34,10 @@
     },
     "style": "dark premium tech, teal glow, minimal"
   },
-  "voice": "English, direct, no hype words"
+  "voice": "English, direct, no hype words",
+  "logo": {
+    "primary": "logo/cbd-mint-logo.png",
+    "sha256": "469f3b018fcd2bd5481b8edca3dbb024b1476f0e44a64e2a543f3a6e629a846f",
+    "updated": "2026-12-15"
+  }
 }

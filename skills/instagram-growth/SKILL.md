@@ -35,6 +35,10 @@ Ask only what's missing; never stall on all of them:
 
 ## Guardrails (non-negotiable)
 
+- **Brand folder first:** read tokens, canonical logo (`brand.json` → `logo.primary`
+  pinned by `brand_guard.py`) and `voice-profile.md` from
+  `brand-reference/<slug>/`; never borrow another brand's logo/colors. Run
+  `brand_guard.py check --slug <slug>` before rendering assets.
 - Never recommend: bots, auto-follow/unfollow, auto-DM scraping, bought
   followers/likes, engagement pods, or password/API-token sharing.
 - Never promise follower counts or timelines ("10k in 30 days"). Give ranges
@@ -182,7 +186,19 @@ Week 4: review analytics table, cut losers, plan month 2 pillars by data.
 ## Related Skills
 
 - `yt-script`, `yt-shorts` (same creator, other platforms)
+- `stories-reels`, `social-template-builder`, `brand-voice` (content + on-brand assets)
+- `growth-team` (full takeover orchestration + standing social manager)
 - `dashboard-builder` (if they later want growth tracked as a dashboard)
+
+## Handoff for `growth-team`
+
+During a takeover, write `social/audit.md` (0–14 audit table + biggest leak) and
+`social/strategy.md` (positioning sentence, pillars, cadence matching capacity),
+then a dated `social/schedule.csv` and per-post folders under
+`social/posts/<date>-<slot>-<slug>/` with rendered asset, `caption.md` and
+`meta.json` (`status: READY_FOR_APPROVAL`). All media goes through
+`output-qa.py` and `brand_guard.py check`; nothing posts/schedules before
+explicit approval of the exact schedule.
 
 ## Anti-slop output gate
 

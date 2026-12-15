@@ -7,6 +7,18 @@ Short, honest before/after examples per skill. Excerpts are illustrative
 on your own material for real output. Guardrails in every example:
 human approval before publishing/sending, no invented numbers.
 
+## growth-team
+
+**Input:** "Take over this business: here's the site and a few real posts."
+**Output:** brand folder (`brand.json` with pinned logo hash, voice profile,
+website inventory) → website scorecard before /100 + implemented branch with
+screenshots and after score → social audit, dated schedule, rendered on-brand
+posts with QA evidence → **one** approval report with numbered items (A1
+website deploy, A2 social publish). On your explicit yes it deploys/publishes
+and verifies. Running alongside: four agent charters, lead pipeline,
+owner dashboard and a daily brief with status + tomorrow's tasks. Nothing goes
+public before approval.
+
 ## brand-voice
 
 **Input:** "Make this sound like us" + 3 of your real posts.

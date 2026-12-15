@@ -24,6 +24,8 @@ and [real outputs from live runs](examples/real-results.md).
 How they're tested: [tests/README.md](tests/README.md).
 
 **By category:** foundation (`brand-voice`, `social-template-builder`) ·
+orchestration (`growth-team` — full business takeover + standing agents for
+socials, website, lead/outreach and dashboard/daily brief) ·
 content & video (`content-engine`, `stories-reels`, `auto-shorts`,
 `image-studio`, `video-studio`, `short-video-distribution`) · website
 pipeline (`website-copy-extractor` → `website-upgrader` → `website-rebuilder`)
@@ -39,6 +41,7 @@ MIT, see `LICENSE-youtube-agent-skill.txt`; voice template in
 
 | Skill | What it does | Origin |
 |---|---|---|
+| `growth-team` | **Orchestrator:** takes over a business online end-to-end — brand folder from live site + real voice, website /100 score + branch implementation, social audit + dated ready-to-post package, one approval-ready report; on approval deploys/publishes. Also stands up the ongoing 4-agent growth team (social manager, website manager, lead/outreach with approval-gated email/follow-up/close, ops/dashboard with daily status + tomorrow's tasks) | CodedByDefault (MIT) |
 | `brand-voice` | Derives a reusable writing-style profile from real posts/notes, then applies it everywhere | ECC (MIT) |
 | `content-engine` | Platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters + repurposing | ECC (MIT) |
 | `instagram-growth` | Organic IG growth: audit, positioning, pillars, Reels, calendar, captions, analytics loop | CodedByDefault (MIT) |
@@ -47,7 +50,6 @@ MIT, see `LICENSE-youtube-agent-skill.txt`; voice template in
 | `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
 | `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
 | `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
-| `stories-reels` | Instagram Stories + Reels as one system (see below) |
 | `website-copy-extractor` | Step 1 website pipeline: build a complete brand folder from the live site (download logo, detect palette/fonts from CSS) + full text inventory with claim flags | CodedByDefault (MIT) |
 | `website-upgrader` | Step 2: renew/upgrade the site where needed — founder-voice copy rewrite (no AI slop) + hierarchy/CTA/visual/SEO upgrades, prioritized NOW/NEXT/LATER | CodedByDefault (MIT) |
 | `website-rebuilder` | Step 3: apply approved copy/upgrades to the real codebase, build + test + visual QA, deploy only on founder go | CodedByDefault (MIT) |
@@ -57,8 +59,9 @@ MIT, see `LICENSE-youtube-agent-skill.txt`; voice template in
 | `video-studio` | Professional 9:16 short-video production (hook scripts, screen demos, ffmpeg assembly, export QA) | CodedByDefault (MIT) |
 | `social-template-builder` | Reusable white-label template systems: brand tokens (`brand.json`) + 6 layout archetypes + SVG/PNG renderer — beautiful templates any business can reuse, not one-off posts | CodedByDefault (MIT) |
 
-Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
-→ `content-engine` → `instagram-growth` / `short-video-distribution`
+Suggested flow: `growth-team` (full takeover + agents) or step-by-step:
+`market-research` → `brand-voice` → `marketing-campaign` →
+`content-engine` → `instagram-growth` / `short-video-distribution`
 → `lead-intelligence` (DMs/outreach) → `seo` (owned channels).
 
 ## Deliberately excluded
@@ -83,7 +86,8 @@ Options: `--target opencode|claude|codex|agents` (default `opencode`,
 `~/.config/opencode/skills/`), `--force` overwrites existing skills,
 `--with-brand-reference` also copies `brand-reference/` into the current
 directory. Without arguments all skills are installed; existing ones are
-skipped. Node >= 18 required.
+skipped. The installer also copies `tools/` to `<skills-dir>/_pack-tools/` so
+installed skills can run `output-qa.py` and `brand_guard.py`. Node >= 18 required.
 
 Or from a clone:
 
@@ -118,4 +122,4 @@ verify-by-looking on the rendered/exported result.
 
 ## Brand reference folder
 
-`brand-reference/` is the single source of truth for brand colors, fonts, logos, ratios and voice — one `<brand>/brand.json` per business (plus `logo/`, `references/`). `image-studio`, `video-studio` and `social-template-builder` all read from it; new brands start from `_template-brand/`. See `brand-reference/README.md`.
+`brand-reference/` is the single source of truth for brand colors, fonts, logos, ratios and voice — one `<brand>/brand.json` per business (plus `logo/`, `references/`, `website/`, `voice-profile.md`). **Every skill and agent reads it by slug**, and the canonical logo is pinned inside `brand.json` (`logo.primary` + `sha256` + `updated`) with `tools/brand_guard.py`; `social-template-builder/scripts/render.py` refuses to render on a missing/mismatched logo. Update the logo once with `brand_guard.py pin --slug <brand> --logo logo/<file>` (after founder confirmation) and all future renders/site builds pick it up. New brands start from `_template-brand/`. See `brand-reference/README.md`.

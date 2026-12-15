@@ -12,8 +12,12 @@ metadata:
 Stories keep followers warm and open DMs. Reels bring new people in.
 Run them as one system: Reels discover, Stories convert attention into
 conversations, Highlights make the profile self-explaining. Brand tokens
-(colors/fonts/logo) come from `brand-reference/<brand>/brand.json`; words
-follow the brand's `voice-profile.md` when present.
+(colors/fonts/logo) and voice come only from `brand-reference/<slug>/`
+(`brand.json` with pinned `logo.primary`/`sha256`, `voice-profile.md`). Run
+`tools/brand_guard.py check --slug <slug>` before rendering any Story/Reel
+cover; render covers/frames with `social-template-builder/scripts/render.py`
+(format story: 1080×1920, feed cover: 1080×1350) so the pinned logo and tokens
+are applied automatically. Never reuse a logo from another brand or a stale copy.
 
 ## When to Use
 
@@ -118,3 +122,22 @@ grids, hero metrics, eyebrow kickers, gradient text, emoji-as-icons); then
 verify by looking at the rendered/exported result at shipping size. Brand
 tokens/voice profile in `brand-reference/` win over this gate; factual copy
 is never replaced and claims never added without asking.
+
+## Output-QA evidence (required)
+
+Before calling output done: render/export every Story frame, Reel cover and
+poster, run `output-qa.py` on each file (`--min-width 1080 --aspect 9:16` for
+stories/Reel covers, `--aspect 4:5` for feed covers), confirm
+`brand_guard.py check --slug <brand>` PASSes and that the pinned logo is visible
+in the footer safe area, inspect the rendered result, fix every FAIL/visual
+defect and re-run. Report files checked + QA outcome in your delivery. No QA
+pass = not finished.
+
+## Handoff for `growth-team`
+
+Output ready-to-post packages under
+`growth-runs/<slug>-<date>/social/posts/<date>-<slot>-<slug>/` with
+`asset.png`, `caption.md`, `meta.json` (`status: READY_FOR_APPROVAL`,
+`post_id`, pillar, format, files, QA result) and list the slot in
+`social/schedule.csv` with exact date/time/timezone. Nothing publishes until
+the client approves the exact schedule/posts.

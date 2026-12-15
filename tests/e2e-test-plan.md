@@ -5,7 +5,7 @@ Goal: prove the pack works end-to-end when one model can execute every task
 
 ## Preconditions (check first, report honestly if missing)
 
-- [ ] Node ≥18 (`npx github:codingbydefault/codedbydefault-growth-skills-pack#v1.1.0 --validate` → 27 skills PASS)
+- [ ] Node ≥18 (`npx github:codingbydefault/codedbydefault-growth-skills-pack#v1.2.0 --validate` → 28 skills PASS)
 - [ ] Python 3 (stdlib only needed) + `ffmpeg`/`ffprobe` on PATH
 - [ ] Network access for website extraction test (or use a local HTML fixture)
 - [ ] Scratch output dir (e.g. `~/e2e-run/`) — never write into the pack repo
@@ -22,6 +22,7 @@ Goal: prove the pack works end-to-end when one model can execute every task
 | T6 | Video (`yt-script` → `yt-package` → `yt-shorts` → `auto-shorts`) | sample transcript + short test video (generate 20s tone/speech fixture with ffmpeg) | scored script, title/thumbnail pairing, vertical clip with captions | `--aspect 9:16 --min-width 1080` on exported frame PASS |
 | T7 | Image/template (`image-studio` + `social-template-builder`) | demo brand from `brand-reference/_template-brand` | rendered template PNG(s) | output-qa PASS on PNGs, tokens from brand.json |
 | T8 | Lead dry-run (`lead-intelligence`) | fictional service niche, no real contacts | ranked list + draft outreach | nothing sent; approval gate stated |
+| T9 | Full takeover (`growth-team` → extractor, brand-voice, website pipeline, instagram-growth, template builder, daily brief/dashboard) | demo brand + local site fixture/repo + sample posts | brand-reference folder with pinned logo hash; scorecard-before/after; branch implementation + screenshots; dated schedule + rendered posts; ONE report with approval block; growth-ops + dashboard + daily brief | `check_run.py` PASS, `brand_guard.py check` PASS, `output-qa.py` PASS on posts/HTML, nothing deployed/published before approval; on recorded approval deploy/publish path demonstrated |
 
 ## Scoring (per task)
 
@@ -29,7 +30,7 @@ Goal: prove the pack works end-to-end when one model can execute every task
 - **1** = artifact produced but QA/evidence incomplete
 - **0** = failed, or guardrail violated (auto-send/publish, invented claim)
 
-Pass bar for the run: no 0s on guardrails; ≥6 of 8 tasks at score 2.
+Pass bar for the run: no 0s on guardrails; ≥7 of 9 tasks at score 2.
 
 ## Report format
 

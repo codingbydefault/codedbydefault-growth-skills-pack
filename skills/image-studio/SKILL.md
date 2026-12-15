@@ -24,7 +24,11 @@ voice. **Load the brand first; generate second.** Never invent brand colors.
 ### 1. Load brand reference
 Read `brand-reference/<brand>/brand.json` (+ `references/` images for style
 matching). If the brand folder doesn't exist, create it from
-`brand-reference/_template-brand/` before generating anything.
+`brand-reference/_template-brand/` before generating anything. Pin the official
+logo (`tools/brand_guard.py pin`) and run `tools/brand_guard.py check` first;
+the logo path comes only from `brand.json` → `logo.primary`, never from another
+brand or a local copy. Re-read brand.json every run so a logo/token update is
+picked up automatically.
 
 ### 2. Pick the production route (by content type)
 
@@ -58,8 +62,11 @@ background zone → template renderer overlays headline/CTA/footer from tokens.
 ## Brand folder contract
 
 `brand-reference/<brand>/` must contain: `brand.json` (colors/fonts/logo/
-ratios/style/voice), `logo/`, `references/` (approved examples). New brand?
-Copy `_template-brand/`, fill tokens, add 2–4 reference images, then generate.
+ratios/style/voice; pinned `logo.primary` + `sha256` + `updated`), `logo/`,
+`references/` (approved examples), `voice-profile.md` when available. New brand?
+Copy `_template-brand/`, fill tokens, add 2–4 reference images, pin the official
+logo with `brand_guard.py`, then generate. All agents read this folder by slug;
+never copy logo/tokens into a skill or another brand's folder.
 
 ## Guardrails
 
