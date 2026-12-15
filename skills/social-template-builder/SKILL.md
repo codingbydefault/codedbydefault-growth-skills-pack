@@ -161,3 +161,12 @@ grids, hero metrics, eyebrow kickers, gradient text, emoji-as-icons); then
 verify by looking at the rendered/exported result at shipping size. Brand
 tokens/voice profile in `brand-reference/` win over this gate; factual copy
 is never replaced and claims never added without asking.
+
+## Output-QA evidence (required)
+
+Before calling output done: export/render the deliverable, run
+`python3 tools/output-qa.py` from the pack root on it (plus type-specific
+checks in `docs/output-qa.md` — aspect/min-width for images/frames,
+screenshot + contrast for sites), inspect the rendered result, fix every
+FAIL and re-run. Report files checked + QA outcome in your delivery.
+No QA pass = not finished.
