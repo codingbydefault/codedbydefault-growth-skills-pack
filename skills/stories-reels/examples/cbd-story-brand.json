@@ -1,0 +1,38 @@
+{
+  "business": "CodedByDefault",
+  "handle": "@codedbydefault",
+  "logo_text": "<CBD/> | CodedByDefault",
+  "colors": {
+    "bg": "#0A0F0E",
+    "bg2": "#0D1512",
+    "accent": "#2DD4BF",
+    "text": "#F4FBF9",
+    "muted": "#8FB5AD"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1920
+  },
+  "video": {
+    "aspect": "9:16",
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "caption_style": "bold bottom-center, brand accent highlight",
+    "intro": "1s logo sting (optional)",
+    "outro": "handle card"
+  },
+  "image": {
+    "ratios": {
+      "feed": "4:5 1080x1350",
+      "square": "1:1 1080x1080",
+      "story": "9:16 1080x1920"
+    },
+    "style": "dark premium tech, teal glow, minimal"
+  },
+  "voice": "English, direct, no hype words"
+}

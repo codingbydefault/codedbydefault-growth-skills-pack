@@ -22,6 +22,8 @@ skill, which is included here as one of eight skills.
 | `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
 | `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
 | `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
+| `stories-reels` | Instagram Stories + Reels as one system: daily 3-frame Story sequences, polls/questions, highlights, hook-first Reel scripts, retention, series/collabs | CodedByDefault (MIT) |
+| `auto-shorts` | Long video → vertical shorts: hook detection (loudness/silence/transcript), smart 9:16 crop, burned captions, loudnorm (ffmpeg) | CodedByDefault (MIT) |
 | `image-studio` | Professional image production from `brand-reference/` tokens (prompt recipe, routes A/B/C, QA) | CodedByDefault (MIT) |
 | `video-studio` | Professional 9:16 short-video production (hook scripts, screen demos, ffmpeg assembly, export QA) | CodedByDefault (MIT) |
 | `social-template-builder` | Reusable white-label template systems: brand tokens (`brand.json`) + 6 layout archetypes + SVG/PNG renderer — beautiful templates any business can reuse, not one-off posts | CodedByDefault (MIT) |
@@ -41,7 +43,7 @@ Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 ## Install
 
 ```bash
-./install.sh                # copies all 11 into ~/.config/opencode/skills/
+./install.sh                # copies all 13 into ~/.config/opencode/skills/
 ./install.sh brand-voice seo # or pick a subset
 ```
 
@@ -51,7 +53,7 @@ directory (OpenCode, Claude Code, Codex, …), keeping `SKILL.md` at its root.
 ## Licensing & attribution
 
 ECC-derived skills are MIT, © 2026 Affaan Mustafa — see `LICENSE-ECC.txt`.
-`instagram-growth`, `social-template-builder`, `image-studio` and `video-studio` are MIT, © 2026 CodedByDefault — see `LICENSE`.
+`instagram-growth`, `social-template-builder`, `image-studio`, `video-studio`, `stories-reels` and `auto-shorts` are MIT, © 2026 CodedByDefault — see `LICENSE`.
 Each ECC skill keeps its upstream frontmatter/description unchanged;
 selection and packaging is ours.
 
