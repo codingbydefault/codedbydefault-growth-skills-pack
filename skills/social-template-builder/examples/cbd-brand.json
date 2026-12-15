@@ -1,0 +1,20 @@
+{
+  "business": "CodedByDefault",
+  "handle": "@codedbydefault",
+  "logo_text": "<CBD/> | CodedByDefault",
+  "colors": {
+    "bg": "#0A0F0E",
+    "bg2": "#0D1512",
+    "accent": "#2DD4BF",
+    "text": "#F4FBF9",
+    "muted": "#8FB5AD"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  }
+}

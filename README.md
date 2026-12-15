@@ -22,6 +22,7 @@ skill, which is included here as one of eight skills.
 | `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
 | `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
 | `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
+| `social-template-builder` | Reusable white-label template systems: brand tokens (`brand.json`) + 6 layout archetypes + SVG/PNG renderer — beautiful templates any business can reuse, not one-off posts | CodedByDefault (MIT) |
 
 Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 → `content-engine` → `instagram-growth` / `short-video-distribution`
@@ -38,7 +39,7 @@ Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 ## Install
 
 ```bash
-./install.sh                # copies all 8 into ~/.config/opencode/skills/
+./install.sh                # copies all 9 into ~/.config/opencode/skills/
 ./install.sh brand-voice seo # or pick a subset
 ```
 
@@ -48,7 +49,7 @@ directory (OpenCode, Claude Code, Codex, …), keeping `SKILL.md` at its root.
 ## Licensing & attribution
 
 ECC-derived skills are MIT, © 2026 Affaan Mustafa — see `LICENSE-ECC.txt`.
-`instagram-growth` is MIT, © 2026 CodedByDefault — see `LICENSE`.
+`instagram-growth` and `social-template-builder` are MIT, © 2026 CodedByDefault — see `LICENSE`.
 Each ECC skill keeps its upstream frontmatter/description unchanged;
 selection and packaging is ours.
 

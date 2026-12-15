@@ -1,0 +1,20 @@
+{
+  "business": "Fysio Praktijk DEMO",
+  "handle": "@fysiopraktijk.demo",
+  "logo_text": "FYSIO+",
+  "colors": {
+    "bg": "#0E1418",
+    "bg2": "#122029",
+    "accent": "#6EC1E4",
+    "text": "#F2F8FB",
+    "muted": "#9DBCC9"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  }
+}

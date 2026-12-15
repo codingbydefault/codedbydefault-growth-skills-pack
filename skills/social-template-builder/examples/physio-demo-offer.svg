@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#122029"/><stop offset="1" stop-color="#0E1418"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#6EC1E4" stop-opacity="0.35"/><stop offset="1" stop-color="#6EC1E4" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<circle cx="900" cy="180" r="420" fill="url(#glow)"/>
+<rect x="80" y="150" width="920" height="6" fill="#6EC1E4"/>
+<text x="80" y="215" font-family="Noto Sans" font-weight="700" font-size="34" letter-spacing="6" fill="#6EC1E4">PIJNVRIJ BEWEGEN</text>
+<text x="80" y="300" font-family="Noto Sans Black" font-weight="900" font-size="86" fill="#F2F8FB">START MET EEN</text>
+<text x="80" y="401" font-family="Noto Sans Black" font-weight="900" font-size="86" fill="#F2F8FB">INTAKE</text>
+
+<text x="80" y="572" font-family="Noto Sans" font-size="44" fill="#9DBCC9">Zonder wachtlijst-gedoe.</text>
+<rect x="80" y="880" width="520" height="92" rx="46" fill="#6EC1E4"/><text x="340" y="940" text-anchor="middle" font-family="Noto Sans" font-weight="700" font-size="40" fill="#06231e">DM "INTAKE"</text>
+<rect x="80" y="1180" width="920" height="2" fill="#6EC1E4" opacity="0.35"/>
+<text x="80" y="1250" font-family="Noto Sans" font-weight="700" font-size="36" fill="#9DBCC9">@fysiopraktijk.demo</text>
+<text x="1000" y="1250" text-anchor="end" font-family="Noto Sans" font-weight="700" font-size="36" fill="#9DBCC9">FYSIO+</text>
+</svg>

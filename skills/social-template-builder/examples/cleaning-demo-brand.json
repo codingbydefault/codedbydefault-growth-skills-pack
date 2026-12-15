@@ -1,0 +1,20 @@
+{
+  "business": "SchoonCo DEMO",
+  "handle": "@schoonco.demo",
+  "logo_text": "SCHOONCO",
+  "colors": {
+    "bg": "#10140f",
+    "bg2": "#16211a",
+    "accent": "#F5B544",
+    "text": "#FBF7EE",
+    "muted": "#C9BFA5"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  }
+}

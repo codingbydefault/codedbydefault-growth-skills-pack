@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#16211a"/><stop offset="1" stop-color="#10140f"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#F5B544" stop-opacity="0.35"/><stop offset="1" stop-color="#F5B544" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<circle cx="900" cy="180" r="420" fill="url(#glow)"/>
+<rect x="80" y="150" width="920" height="6" fill="#F5B544"/>
+<text x="80" y="215" font-family="Noto Sans" font-weight="700" font-size="34" letter-spacing="6" fill="#F5B544">VOOR SCHOONMAAKBEDRIJVEN</text>
+<text x="80" y="300" font-family="Noto Sans Black" font-weight="900" font-size="86" fill="#FBF7EE">VOLLE AGENDA.</text>
+<text x="80" y="401" font-family="Noto Sans Black" font-weight="900" font-size="86" fill="#FBF7EE">LEGE AVONDEN.</text>
+
+<text x="80" y="572" font-family="Noto Sans" font-size="44" fill="#C9BFA5">Offerte → planning → factuur, automatisch.</text>
+
+<rect x="80" y="1180" width="920" height="2" fill="#F5B544" opacity="0.35"/>
+<text x="80" y="1250" font-family="Noto Sans" font-weight="700" font-size="36" fill="#C9BFA5">@schoonco.demo</text>
+<text x="1000" y="1250" text-anchor="end" font-family="Noto Sans" font-weight="700" font-size="36" fill="#C9BFA5">SCHOONCO</text>
+</svg>
