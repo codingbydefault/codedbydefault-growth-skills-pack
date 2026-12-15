@@ -12,6 +12,8 @@
     "brand-reference/",
     "examples/",
     "tests/",
+    "docs/",
+    "tools/",
     "LICENSE",
     "LICENSE-ECC.txt",
     "README.md"

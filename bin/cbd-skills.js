@@ -73,9 +73,10 @@ if (opts.validate) {
     const fm = readFileSync(file, "utf8").match(/^---\n([\s\S]*?)\n---/);
     if (!fm) { check(`${n} frontmatter`, false, "missing --- block"); continue; }
     const name = fm[1].match(/^name:\s*(.+)$/m);
-    const desc = fm[1].match(/^description:\s*(.+)$/m);
+    const descM = fm[1].match(/^description:\s*(.*(?:\n[ \t]+.*)*)$/m);
+    const descText = descM ? descM[1].replace(/^[>\-|+]*\s*/, "").replace(/\s+/g, " ").trim() : "";
     check(`${n} name = dir`, !!name && name[1].trim() === n, name ? name[1].trim() : "no name");
-    check(`${n} description`, !!desc && desc[1].trim().length >= 40, desc ? `${desc[1].trim().length} chars` : "missing");
+    check(`${n} description`, descText.length >= 40, descText ? `${descText.length} chars` : "missing");
   }
   check("LICENSE (MIT)", existsSync(join(PKG_ROOT, "LICENSE")));
   check("LICENSE-ECC.txt", existsSync(join(PKG_ROOT, "LICENSE-ECC.txt")));

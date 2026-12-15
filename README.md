@@ -28,7 +28,12 @@ content & video (`content-engine`, `stories-reels`, `auto-shorts`,
 `image-studio`, `video-studio`, `short-video-distribution`) · website
 pipeline (`website-copy-extractor` → `website-upgrader` → `website-rebuilder`)
 · growth & research (`instagram-growth`, `lead-intelligence`,
-`marketing-campaign`, `seo`, `market-research`).
+`marketing-campaign`, `seo`, `market-research`) ·
+YouTube (`yt-script`, `yt-package`, `yt-plan`, `yt-shorts`, `yt-edit`,
+`yt-chapters`, `yt-seo`, `yt-audit`, `yt-retention`, `yt-viral`, `yt-comment`
+— upstream [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill),
+MIT, see `LICENSE-youtube-agent-skill.txt`; voice template in
+`docs/yt-voice-template.md`).
 
 ## Skills in the pack
 
@@ -93,6 +98,8 @@ directory (OpenCode, Claude Code, Codex, …), keeping `SKILL.md` at its root.
 ## Licensing & attribution
 
 ECC-derived skills are MIT, © 2026 Affaan Mustafa — see `LICENSE-ECC.txt`.
+YouTube (`yt-*`) skills are MIT, © 2026 Jake Schincariol — see
+`LICENSE-youtube-agent-skill.txt`.
 `instagram-growth`, `social-template-builder`, `image-studio`, `video-studio`, `stories-reels` and `auto-shorts` are MIT, © 2026 CodedByDefault — see `LICENSE`.
 Each ECC skill keeps its upstream frontmatter/description unchanged;
 selection and packaging is ours.
