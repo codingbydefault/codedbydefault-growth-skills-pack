@@ -1,0 +1,60 @@
+# CodedByDefault Growth Skills Pack
+
+A curated bundle of agent skills (SKILL.md format) to grow a business:
+brand voice, multi-platform content, Instagram growth, short-video
+distribution, campaigns, lead intelligence, SEO, and market research.
+
+Built for CodedByDefault (Zeeland, NL — software, AI & automation for
+service businesses) but generic enough for any small business. This is a
+**separate pack** from the standalone
+[instagram-growth](https://github.com/codingbydefault/instagram-growth-skill)
+skill, which is included here as one of eight skills.
+
+## Skills in the pack
+
+| Skill | What it does | Origin |
+|---|---|---|
+| `brand-voice` | Derives a reusable writing-style profile from real posts/notes, then applies it everywhere | ECC (MIT) |
+| `content-engine` | Platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters + repurposing | ECC (MIT) |
+| `instagram-growth` | Organic IG growth: audit, positioning, pillars, Reels, calendar, captions, analytics loop | CodedByDefault (MIT) |
+| `short-video-distribution` | Ship one vertical video to TikTok / Shorts / Reels with native captions per platform | ECC (MIT) |
+| `marketing-campaign` | End-to-end campaign: audience research, positioning, angle, landing-page + email copy | ECC (MIT) |
+| `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
+| `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
+| `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
+
+Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
+→ `content-engine` → `instagram-growth` / `short-video-distribution`
+→ `lead-intelligence` (DMs/outreach) → `seo` (owned channels).
+
+## Deliberately excluded
+
+- `social-publisher` (ECC): needs a paid SocialClaw workspace API key and
+  third-party publishing service. Revisit only if we adopt SocialClaw.
+- `deep-research` (ECC): depends on Firecrawl/Exa MCP servers not in our stack.
+- Generic "marketing" repos found via GitHub search were mostly prompt dumps
+  with no tests, licenses, or maintenance — skipped.
+
+## Install
+
+```bash
+./install.sh                # copies all 8 into ~/.config/opencode/skills/
+./install.sh brand-voice seo # or pick a subset
+```
+
+Or manually copy any `skills/<name>/` folder into your agent's skills
+directory (OpenCode, Claude Code, Codex, …), keeping `SKILL.md` at its root.
+
+## Licensing & attribution
+
+ECC-derived skills are MIT, © 2026 Affaan Mustafa — see `LICENSE-ECC.txt`.
+`instagram-growth` is MIT, © 2026 CodedByDefault — see `LICENSE`.
+Each ECC skill keeps its upstream frontmatter/description unchanged;
+selection and packaging is ours.
+
+## Guardrails (pack-wide)
+
+- No bots, bought followers, engagement pods, scraped-contact spam, or
+  auto-DM/outreach sends. Lead work is scored drafts for human approval.
+- No invented metrics, client names, or guarantees in any output.
+- Skills grant no new permissions; publishing stays human-approved.
