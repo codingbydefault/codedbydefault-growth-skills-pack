@@ -99,6 +99,11 @@ selection and packaging is ours.
 
 ## Guardrails (pack-wide)
 
+Every output-producing skill ends with the anti-slop output gate
+([docs/anti-slop.md](docs/anti-slop.md), distilled from impeccable's craft
+floor): category-guess test, swap test, no unchosen template defaults,
+verify-by-looking on the rendered/exported result.
+
 - No bots, bought followers, engagement pods, scraped-contact spam, or
   auto-DM/outreach sends. Lead work is scored drafts for human approval.
 - No invented metrics, client names, or guarantees in any output.

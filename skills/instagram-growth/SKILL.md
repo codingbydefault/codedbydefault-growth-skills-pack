@@ -183,3 +183,14 @@ Week 4: review analytics table, cut losers, plan month 2 pillars by data.
 
 - `yt-script`, `yt-shorts` (same creator, other platforms)
 - `dashboard-builder` (if they later want growth tracked as a dashboard)
+
+## Anti-slop output gate
+
+Before shipping output, run the pack-wide gate in `docs/anti-slop.md`:
+(1) category-guess test — if tone/aesthetic is obvious from the niche alone,
+rework; (2) swap test — if it would fit a competitor unchanged, lead with the
+one uniquely true receipt instead; (3) no unchosen template defaults (icon-card
+grids, hero metrics, eyebrow kickers, gradient text, emoji-as-icons); then
+verify by looking at the rendered/exported result at shipping size. Brand
+tokens/voice profile in `brand-reference/` win over this gate; factual copy
+is never replaced and claims never added without asking.

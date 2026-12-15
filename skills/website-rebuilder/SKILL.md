@@ -61,3 +61,14 @@ report the blocker with options — don't improvise a different design/copy.
 - Secrets/.env untouched. Analytics/consent snippets preserved.
 - If build fails on pre-existing issues, report them as pre-existing with
   evidence (git stash comparison), don't silently fix the whole repo.
+
+## Anti-slop output gate
+
+Before shipping output, run the pack-wide gate in `docs/anti-slop.md`:
+(1) category-guess test — if tone/aesthetic is obvious from the niche alone,
+rework; (2) swap test — if it would fit a competitor unchanged, lead with the
+one uniquely true receipt instead; (3) no unchosen template defaults (icon-card
+grids, hero metrics, eyebrow kickers, gradient text, emoji-as-icons); then
+verify by looking at the rendered/exported result at shipping size. Brand
+tokens/voice profile in `brand-reference/` win over this gate; factual copy
+is never replaced and claims never added without asking.
