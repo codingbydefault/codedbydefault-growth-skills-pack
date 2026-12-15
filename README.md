@@ -23,6 +23,10 @@ output looks like per skill: [examples/showcase.md](examples/showcase.md) —
 and [real outputs from live runs](examples/real-results.md).
 How they're tested: [tests/README.md](tests/README.md).
 
+**Growth Team:** the orchestrator skill + four agent charters + brand-guard
+scripts also live in their own repo:
+[github.com/codingbydefault/growth-team](https://github.com/codingbydefault/growth-team).
+
 **By category:** foundation (`brand-voice`, `social-template-builder`) ·
 orchestration (`growth-team` — full business takeover + standing agents for
 socials, website, lead/outreach and dashboard/daily brief) ·
