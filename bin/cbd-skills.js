@@ -16,7 +16,7 @@ const TARGETS = {
 };
 
 const args = process.argv.slice(2);
-const opts = { target: "opencode", force: false, list: false, withBrand: false, names: [] };
+const opts = { target: "opencode", force: false, list: false, validate: false, withBrand: false, names: [] };
 for (let i = 0; i < args.length; i++) {
   const a = args[i];
   if (a === "--list" || a === "-l") opts.list = true;
@@ -24,6 +24,7 @@ for (let i = 0; i < args.length; i++) {
   else if (a === "--with-brand-reference") opts.withBrand = true;
   else if (a === "--target" || a === "-t") opts.target = args[++i];
   else if (a === "--help" || a === "-h") { printHelp(); process.exit(0); }
+  else if (a === "--validate") opts.validate = true;
   else if (a.startsWith("--target=")) opts.target = a.slice("--target=".length);
   else if (!a.startsWith("-")) opts.names.push(a);
   else { console.error(`unknown option: ${a}`); process.exit(2); }
@@ -37,6 +38,7 @@ Usage:
 
 Options:
   --list, -l                  list available skills and exit
+  --validate                  check every skill (SKILL.md, frontmatter name = dir, description) and exit
   --target, -t <name>         opencode (default) | claude | codex | agents
   --force, -f                 overwrite skills that already exist
   --with-brand-reference      also copy brand-reference/ into the current directory
@@ -56,6 +58,29 @@ const available = readdirSync(SRC, { withFileTypes: true })
 if (opts.list) {
   console.log(available.join("\n"));
   process.exit(0);
+}
+
+if (opts.validate) {
+  const { readFileSync } = require("fs");
+  let failed = 0;
+  const check = (label, ok, detail = "") => {
+    console.log(`${ok ? "PASS" : "FAIL"}  ${label}${detail ? " — " + detail : ""}`);
+    if (!ok) failed++;
+  };
+  for (const n of available) {
+    const file = join(SRC, n, "SKILL.md");
+    if (!existsSync(file)) { check(`${n}/SKILL.md exists`, false); continue; }
+    const fm = readFileSync(file, "utf8").match(/^---\n([\s\S]*?)\n---/);
+    if (!fm) { check(`${n} frontmatter`, false, "missing --- block"); continue; }
+    const name = fm[1].match(/^name:\s*(.+)$/m);
+    const desc = fm[1].match(/^description:\s*(.+)$/m);
+    check(`${n} name = dir`, !!name && name[1].trim() === n, name ? name[1].trim() : "no name");
+    check(`${n} description`, !!desc && desc[1].trim().length >= 40, desc ? `${desc[1].trim().length} chars` : "missing");
+  }
+  check("LICENSE (MIT)", existsSync(join(PKG_ROOT, "LICENSE")));
+  check("LICENSE-ECC.txt", existsSync(join(PKG_ROOT, "LICENSE-ECC.txt")));
+  console.log(failed ? `\n${failed} check(s) failed` : `\nall checks passed (${available.length} skills)`);
+  process.exit(failed ? 1 : 0);
 }
 
 const dest = TARGETS[opts.target];

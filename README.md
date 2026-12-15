@@ -8,7 +8,19 @@ Built for CodedByDefault (Zeeland, NL — software, AI & automation for
 service businesses) but generic enough for any small business. This is a
 **separate pack** from the standalone
 [instagram-growth](https://github.com/codingbydefault/instagram-growth-skill)
-skill, which is included here as one of eight skills.
+skill, which is also included here.
+
+**Try it in 30 seconds:**
+
+```bash
+npx github:codingbydefault/codedbydefault-growth-skills-pack --list     # see all skills
+npx github:codingbydefault/codedbydefault-growth-skills-pack --validate # health check
+npx github:codingbydefault/codedbydefault-growth-skills-pack brand-voice seo
+```
+
+Then tell your agent e.g. *"Use brand-voice on these 3 posts"*. What good
+output looks like per skill: [examples/showcase.md](examples/showcase.md).
+How they're tested: [tests/README.md](tests/README.md).
 
 ## Skills in the pack
 

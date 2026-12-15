@@ -10,6 +10,8 @@
     "bin/",
     "skills/",
     "brand-reference/",
+    "examples/",
+    "tests/",
     "LICENSE",
     "LICENSE-ECC.txt",
     "README.md"
