@@ -22,6 +22,10 @@ skill, which is included here as one of eight skills.
 | `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
 | `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
 | `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
+| `stories-reels` | Instagram Stories + Reels as one system (see below) |
+| `website-copy-extractor` | Step 1 website pipeline: build a complete brand folder from the live site (download logo, detect palette/fonts from CSS) + full text inventory with claim flags | CodedByDefault (MIT) |
+| `website-upgrader` | Step 2: renew/upgrade the site where needed — founder-voice copy rewrite (no AI slop) + hierarchy/CTA/visual/SEO upgrades, prioritized NOW/NEXT/LATER | CodedByDefault (MIT) |
+| `website-rebuilder` | Step 3: apply approved copy/upgrades to the real codebase, build + test + visual QA, deploy only on founder go | CodedByDefault (MIT) |
 | `stories-reels` | Instagram Stories + Reels as one system: daily 3-frame Story sequences, polls/questions, highlights, hook-first Reel scripts, retention, series/collabs | CodedByDefault (MIT) |
 | `auto-shorts` | Long video → vertical shorts: hook detection (loudness/silence/transcript), smart 9:16 crop, burned captions, loudnorm (ffmpeg) | CodedByDefault (MIT) |
 | `image-studio` | Professional image production from `brand-reference/` tokens (prompt recipe, routes A/B/C, QA) | CodedByDefault (MIT) |
@@ -43,7 +47,7 @@ Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 ## Install
 
 ```bash
-./install.sh                # copies all 13 into ~/.config/opencode/skills/
+./install.sh                # copies all 16 into ~/.config/opencode/skills/
 ./install.sh brand-voice seo # or pick a subset
 ```
 

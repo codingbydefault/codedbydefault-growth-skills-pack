@@ -1,0 +1,108 @@
+{
+  "business": "CodedByDefault",
+  "handle": "@codedbydefault",
+  "logo_text": "CodedByDefault",
+  "colors": {
+    "bg": "#ffffff",
+    "accent": "#ff7a00",
+    "text": "#F4FBF9",
+    "muted": "#8FB5AD"
+  },
+  "detected": {
+    "palette_ranked": [
+      {
+        "hex": "#ffffff",
+        "count": 16
+      },
+      {
+        "hex": "#ff7a00",
+        "count": 10
+      },
+      {
+        "hex": "#f6f4ee",
+        "count": 8
+      },
+      {
+        "hex": "#b9b7b1",
+        "count": 8
+      },
+      {
+        "hex": "#80848b",
+        "count": 6
+      },
+      {
+        "hex": "#11141a",
+        "count": 6
+      },
+      {
+        "hex": "#777c84",
+        "count": 6
+      },
+      {
+        "hex": "#9da1a8",
+        "count": 4
+      },
+      {
+        "hex": "#b6bac0",
+        "count": 4
+      },
+      {
+        "hex": "#10131a",
+        "count": 4
+      },
+      {
+        "hex": "#e9e6df",
+        "count": 4
+      },
+      {
+        "hex": "#676a70",
+        "count": 4
+      }
+    ],
+    "theme_color": "#090b0f",
+    "fonts": [
+      "'DM Mono'",
+      "Syne",
+      "Arial,Helvetica,sans-serif",
+      "Manrope,sans-serif",
+      "Impact,\"Arial Black\",Arial,sans-serif"
+    ],
+    "logo_files": [
+      "codedbydefault-logo-v02.png",
+      "codedbydefault-logo-v02.png",
+      "codedbydefault-logo-v02.png",
+      "fodmap-logo.png",
+      "geregeldwerk-logo-transparant.png"
+    ]
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  },
+  "image": {
+    "ratios": {
+      "feed": "4:5 1080x1350",
+      "square": "1:1 1080x1080",
+      "story": "9:16 1080x1920"
+    },
+    "style": "derived from site — review PALETTE.md/FONTS.md"
+  },
+  "video": {
+    "aspect": "9:16",
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "caption_style": "bold bottom-center, brand accent highlight",
+    "intro": "1s logo sting (optional)",
+    "outro": "handle card"
+  },
+  "voice": "set from voice-profile / founder lane after extractor text run",
+  "source": {
+    "url": "https://www.codedbydefault.com/",
+    "title": "CodedByDefault — Beyond default"
+  }
+}
