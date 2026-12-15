@@ -1,0 +1,24 @@
+{
+  "name": "codedbydefault-growth-skills-pack",
+  "version": "1.0.0",
+  "description": "CodedByDefault Growth Skills Pack — agent skills (SKILL.md) for growing a business",
+  "license": "MIT",
+  "bin": {
+    "cbd-skills": "./bin/cbd-skills.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "brand-reference/",
+    "LICENSE",
+    "LICENSE-ECC.txt",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codingbydefault/codedbydefault-growth-skills-pack.git"
+  }
+}

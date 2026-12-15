@@ -46,8 +46,24 @@ Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 
 ## Install
 
+Via npx, straight from GitHub (no npm account needed):
+
 ```bash
-./install.sh                # copies all 16 into ~/.config/opencode/skills/
+npx github:codingbydefault/codedbydefault-growth-skills-pack --list
+npx github:codingbydefault/codedbydefault-growth-skills-pack brand-voice seo
+npx github:codingbydefault/codedbydefault-growth-skills-pack --target claude --force
+```
+
+Options: `--target opencode|claude|codex|agents` (default `opencode`,
+`~/.config/opencode/skills/`), `--force` overwrites existing skills,
+`--with-brand-reference` also copies `brand-reference/` into the current
+directory. Without arguments all skills are installed; existing ones are
+skipped. Node >= 18 required.
+
+Or from a clone:
+
+```bash
+./install.sh                # copies all skills into ~/.config/opencode/skills/
 ./install.sh brand-voice seo # or pick a subset
 ```
 
