@@ -38,3 +38,7 @@ brand-reference/
 Consumers: `social-template-builder` (posters), `image-studio` (images),
 `video-studio` (Reels/Shorts). Update tokens here — never hard-code a brand
 color/font/logo anywhere else.
+
+## Hard rule — client/project brands are untouchable
+
+Logos, colors and fonts of brands we work on (client projects, portfolio products like DefaultStackR/BUMPR/Fodmap Tracker/GeregeldWerk) may **never** be altered, recolored or restyled. Brand-token changes apply only to the selected brand's own sections/files. Global find-replace on CSS is forbidden — scope every color change to the owning brand's selectors/files. (Learned 2026-12-15: a global violet→orange replace hit DefaultStackR/BUMPR accents; reverted.)

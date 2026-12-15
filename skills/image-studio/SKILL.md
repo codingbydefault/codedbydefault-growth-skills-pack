@@ -63,6 +63,9 @@ Copy `_template-brand/`, fill tokens, add 2–4 reference images, then generate.
 
 ## Guardrails
 
+- **Client/project brand logos and colors are untouchable** — never recolor, redraw, or restyle another brand's logo/identity; token changes scope to the selected brand's own files/sections only.
+
+
 - No competing-brand logos, no invented products/prices/results in imagery.
 - Faces/people: AI-generated or consented only; no real-person impersonation.
 - Health/finance: no before/after outcome imagery implying guaranteed results.

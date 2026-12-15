@@ -128,6 +128,9 @@ Details: `references/design-rules.md` (type scale, spacing, contrast).
 
 ## Guardrails
 
+- **Client/project brand logos and colors are untouchable** — never recolor, redraw, or restyle another brand's logo/identity; token changes scope to the selected brand's own files/sections only.
+
+
 - No invented claims/results inside example copy — placeholders or real,
   sourced copy only; health/finance niches: no guaranteed outcomes.
 - Client logos/trademarks only with their permission; demo brands labeled DEMO.
