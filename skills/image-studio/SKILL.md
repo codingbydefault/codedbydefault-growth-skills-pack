@@ -1,0 +1,70 @@
+---
+name: image-studio
+description: Produce professional social images (feed posts, covers, carousels, thumbnails) from the shared brand-reference folder — palette, fonts, logo and style tokens drive every generation. Use when asked to create, edit, or art-direct images/photos/graphics for a brand in brand-reference/.
+metadata:
+  version: "1.0.0"
+  origin: CodedByDefault original
+  license: MIT
+---
+
+# Image Studio
+
+Professional images, on-brand by construction. The source of truth is
+`brand-reference/<brand>/brand.json` — colors, fonts, logo, ratios, style,
+voice. **Load the brand first; generate second.** Never invent brand colors.
+
+## When to Use
+
+- "Make an image/poster/cover/thumbnail for <brand>"
+- "Generate a product/lifestyle/hero image in our style"
+- "Edit this photo into our brand look"
+
+## Workflow
+
+### 1. Load brand reference
+Read `brand-reference/<brand>/brand.json` (+ `references/` images for style
+matching). If the brand folder doesn't exist, create it from
+`brand-reference/_template-brand/` before generating anything.
+
+### 2. Pick the production route (by content type)
+
+| Route | Use for | Tool |
+|---|---|---|
+| **A. Text poster/template** | headlines, offers, teach lists, quotes | `social-template-builder` renderer (SVG→PNG) — text always real, never AI-drawn |
+| **B. AI illustration/photo** | hero scenes, mascots, product shots, backgrounds | image generator with the prompt recipe below; if unavailable/balance-less, emit a **ChatGPT prompt pack** (`image-prompts.md` pattern) |
+| **C. Photo edit** | real photos → brand grade | generator edit mode with reference image + brand tokens, or ffmpeg/ImageMagick grade (palette, vignette, glow) |
+
+### 3. Prompt recipe (route B/C)
+Always include, in this order:
+1. Ratio + placement ("Vertical 4:5, 1080×1350, headline zone top third")
+2. Brand palette by hex (`bg #0A0F0E, accent #2DD4BF glow, text #F4FBF9`)
+3. Subject + mood, one sentence each
+4. Style anchor ("clean modern flat illustration, premium, negative space")
+5. Text discipline: either NO text, or exact strings in quotes + "spelled EXACTLY"
+6. Exclusions: no watermark, no extra letters, no tiny UI text
+
+### 4. Compose with templates when text matters
+Route A output wins whenever words carry the message. Combine: AI scene as
+background zone → template renderer overlays headline/CTA/footer from tokens.
+
+### 5. QA before delivery
+- [ ] Palette matches brand.json hexes (eyeball + reference images side by side)
+- [ ] All text spell-checked character-for-character (regenerate, don't patch AI text)
+- [ ] Logo/handle in footer safe area, legible at thumbnail size
+- [ ] Contrast AA for any text overlay; headline zone uncluttered
+- [ ] Correct ratio/export size; SVG/source saved next to PNG when templated
+- [ ] Saved under the brand's assets with a dated, descriptive name
+
+## Brand folder contract
+
+`brand-reference/<brand>/` must contain: `brand.json` (colors/fonts/logo/
+ratios/style/voice), `logo/`, `references/` (approved examples). New brand?
+Copy `_template-brand/`, fill tokens, add 2–4 reference images, then generate.
+
+## Guardrails
+
+- No competing-brand logos, no invented products/prices/results in imagery.
+- Faces/people: AI-generated or consented only; no real-person impersonation.
+- Health/finance: no before/after outcome imagery implying guaranteed results.
+- If the generator is unavailable, ship the prompt pack — never fake-render
+  text with a raster hack and call it editable.

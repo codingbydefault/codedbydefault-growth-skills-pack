@@ -1,0 +1,38 @@
+{
+  "business": "Fysio Praktijk DEMO",
+  "handle": "@fysiopraktijk.demo",
+  "logo_text": "FYSIO+",
+  "colors": {
+    "bg": "#0E1418",
+    "bg2": "#122029",
+    "accent": "#6EC1E4",
+    "text": "#F2F8FB",
+    "muted": "#9DBCC9"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  },
+  "video": {
+    "aspect": "9:16",
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "caption_style": "bold bottom-center, brand accent highlight",
+    "intro": "1s logo sting (optional)",
+    "outro": "handle card"
+  },
+  "image": {
+    "ratios": {
+      "feed": "4:5 1080x1350",
+      "square": "1:1 1080x1080",
+      "story": "9:16 1080x1920"
+    },
+    "style": "dark premium tech, teal glow, minimal"
+  },
+  "voice": "Dutch, practical, friendly"
+}

@@ -22,6 +22,8 @@ skill, which is included here as one of eight skills.
 | `lead-intelligence` | Signal-based lead scoring, ranking and warm-path outreach pipeline (human-approved sends) | ECC (MIT) |
 | `seo` | Technical/on-page SEO audit, structured data, Core Web Vitals, content strategy | ECC (MIT) |
 | `market-research` | Competitive/market research with source attribution and decision-oriented summaries | ECC (MIT) |
+| `image-studio` | Professional image production from `brand-reference/` tokens (prompt recipe, routes A/B/C, QA) | CodedByDefault (MIT) |
+| `video-studio` | Professional 9:16 short-video production (hook scripts, screen demos, ffmpeg assembly, export QA) | CodedByDefault (MIT) |
 | `social-template-builder` | Reusable white-label template systems: brand tokens (`brand.json`) + 6 layout archetypes + SVG/PNG renderer — beautiful templates any business can reuse, not one-off posts | CodedByDefault (MIT) |
 
 Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
@@ -39,7 +41,7 @@ Suggested flow: `market-research` → `brand-voice` → `marketing-campaign`
 ## Install
 
 ```bash
-./install.sh                # copies all 9 into ~/.config/opencode/skills/
+./install.sh                # copies all 11 into ~/.config/opencode/skills/
 ./install.sh brand-voice seo # or pick a subset
 ```
 
@@ -49,7 +51,7 @@ directory (OpenCode, Claude Code, Codex, …), keeping `SKILL.md` at its root.
 ## Licensing & attribution
 
 ECC-derived skills are MIT, © 2026 Affaan Mustafa — see `LICENSE-ECC.txt`.
-`instagram-growth` and `social-template-builder` are MIT, © 2026 CodedByDefault — see `LICENSE`.
+`instagram-growth`, `social-template-builder`, `image-studio` and `video-studio` are MIT, © 2026 CodedByDefault — see `LICENSE`.
 Each ECC skill keeps its upstream frontmatter/description unchanged;
 selection and packaging is ours.
 
@@ -59,3 +61,7 @@ selection and packaging is ours.
   auto-DM/outreach sends. Lead work is scored drafts for human approval.
 - No invented metrics, client names, or guarantees in any output.
 - Skills grant no new permissions; publishing stays human-approved.
+
+## Brand reference folder
+
+`brand-reference/` is the single source of truth for brand colors, fonts, logos, ratios and voice — one `<brand>/brand.json` per business (plus `logo/`, `references/`). `image-studio`, `video-studio` and `social-template-builder` all read from it; new brands start from `_template-brand/`. See `brand-reference/README.md`.

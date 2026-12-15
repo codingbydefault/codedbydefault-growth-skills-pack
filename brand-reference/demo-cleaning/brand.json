@@ -1,0 +1,38 @@
+{
+  "business": "SchoonCo DEMO",
+  "handle": "@schoonco.demo",
+  "logo_text": "SCHOONCO",
+  "colors": {
+    "bg": "#10140f",
+    "bg2": "#16211a",
+    "accent": "#F5B544",
+    "text": "#FBF7EE",
+    "muted": "#C9BFA5"
+  },
+  "fonts": {
+    "head": "Noto Sans Black",
+    "body": "Noto Sans"
+  },
+  "size": {
+    "w": 1080,
+    "h": 1350
+  },
+  "video": {
+    "aspect": "9:16",
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "caption_style": "bold bottom-center, brand accent highlight",
+    "intro": "1s logo sting (optional)",
+    "outro": "handle card"
+  },
+  "image": {
+    "ratios": {
+      "feed": "4:5 1080x1350",
+      "square": "1:1 1080x1080",
+      "story": "9:16 1080x1920"
+    },
+    "style": "dark premium tech, teal glow, minimal"
+  },
+  "voice": "Dutch, practical, friendly"
+}
